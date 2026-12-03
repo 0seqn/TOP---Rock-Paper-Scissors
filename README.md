@@ -1,2 +1,2 @@
-# TOP---Calculator
-A calculator in the foundations path of the odin project made in JS!
+# TOP---Rock-Paper-Scissors
+A rock paper scissors game made in javascript!
